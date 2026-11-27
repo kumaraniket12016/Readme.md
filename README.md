@@ -30,9 +30,9 @@ Core CS Subject Focus (VTU 2025 Scheme)
  Featured & Upcoming Projects
 
 #### Current Personal Projects
-- **[Project Name 1, e.g., Campus Utility / Study Planner App]** — *[In Progress]*  
-  A lightweight tool built to solve [specific everyday problem]. Focuses on clean user flow, local data persistence, and clear setup instructions.
-- **[Project Name 2, e.g., Core CS Lab & Visualizers]** — *[Active]*  
+- **[Herbal hair oil website *[In Progress]*  
+  A lightweight tool built to solve [Hair related problems]. Focuses on clean user flow, local data persistence, and clear setup instructions.
+- **[Shagun - web interface to book community hall]
   Clean, well-commented implementations of 3rd-semester algorithms and lab programs with step-by-step explanations and test cases.
 
 #### Future Personal & Capstone Roadmap
@@ -40,7 +40,6 @@ Core CS Subject Focus (VTU 2025 Scheme)
 - **Capstone Project Direction (Final Year):** Exploring practical solutions in **[pick 1–2 areas: e.g., Smart Campus Systems / Developer Productivity Tools / Applied Data Systems]**. Early problem statements, architecture sketches, and prototypes are tracked in my `capstone-planning` repository.
 
 ---
-
-### 📌 How to Explore My Profile
-1. Check my **Pinned Repositories** below for complete, runnable projects with clear READMEs.
+ How to Explore My Profile
+1. Check my **kumaraniket12016@gmail.com** below for complete, runnable projects with clear READMEs.
 2. Look at commit histories to see incremental progress, bug fixes, and iterative design.
