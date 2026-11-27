@@ -1,16 +1,14 @@
 # Readme.md
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Aniket Kumar 
 
 **3rd Semester Computer Science & Engineering Student | VTU 2025 Scheme**  
 Building practical software by turning core computer science theory into working code.
-
-- 📍 Based in [Your City, e.g., Bengaluru, Karnataka]
-- 🎯 Currently focused on: Core CS fundamentals, clean coding practices, and end-to-end app development
-- 📫 Reach me at: [your.email@example.com] | [LinkedIn](https://linkedin.com/in/yourprofile)
+ Based in [Mangalore,Karnataka]
+ Currently focused on: Core CS fundamentals, clean coding practices, and end-to-end app developmentReach me at: [kumaraniket12016@gmail.com] | [LinkedIn](https://linkedin.com/in/kumaraniket12016@gmail.com)
 
 ---
 
-### 🛠️ Deliverable Skills
+Deliverable Skills
 *Tools and concepts I can actively use to build, test, and ship working features:*
 
 - **Programming & Problem Solving:** C, C++, Python, Java *(writing modular code, debugging, and analyzing time/space efficiency)*
@@ -20,7 +18,7 @@ Building practical software by turning core computer science theory into working
 
 ---
 
-### 📚 Core CS Subject Focus (VTU 2025 Scheme)
+Core CS Subject Focus (VTU 2025 Scheme)
 *Connecting semester coursework to real engineering outputs:*
 
 - **Data Structures & Algorithms:** Implementing trees, graphs, sorting, and searching from scratch—with notes on why specific structures fit specific problems.
@@ -29,8 +27,7 @@ Building practical software by turning core computer science theory into working
 - **Digital Logic & Discrete Foundations:** Applying formal logic and mathematical reasoning to optimize conditionals and state machines.
 
 ---
-
-### 🚀 Featured & Upcoming Projects
+ Featured & Upcoming Projects
 
 #### Current Personal Projects
 - **[Project Name 1, e.g., Campus Utility / Study Planner App]** — *[In Progress]*  
